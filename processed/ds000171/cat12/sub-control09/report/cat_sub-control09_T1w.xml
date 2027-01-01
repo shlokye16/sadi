@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="utf-8"?>
+<S>
+   <SPMpreprocessing>
+      <Affine>[1.08990111109123 -0.000727098976529618 -0.0856819085335301 0.390483462360482;0.0466686474822596 0.926699567837176 0.479647934604494 14.7370278803316;0.0715016486333139 -0.487204198036759 1.02987444512027 -7.3168349324167;0 0 0 1]</Affine>
+      <Affine0>[1.08990111109123 -0.000727098976529618 -0.0856819085335301 0.390483462360482;0.0466686474822596 0.926699567837176 0.479647934604494 14.7370278803316;0.0715016486333139 -0.487204198036759 1.02987444512027 -7.3168349324167;0 0 0 1]</Affine0>
+      <lkp>[1 2 3 3 4 4 4 5 5 5 5 6 6]</lkp>
+      <mn>[278.873683587165 396.808619829693 148.959454970004 174.977990710774 144.591781054462 41.4417417133924 79.742232040269 289.940605313636 597.278237751804 474.040520306505 300.059272976961 82.8207346420384 20.0590266880049]</mn>
+      <vr>[2056.68355717014;285.82160709595;2731.0199581776;2536.73413824313;1574.17576464273;234.980016908933;553.619684651149;4156.2575377497;26378.6111735068;13180.0695950755;4346.52119387831;1568.17914854772;83.2747015208085]</vr>
+      <ll>-5.66831207275391</ll>
+      <Affine_translation>[0.390483462360482 14.7370278803316 -7.3168349324167]</Affine_translation>
+      <Affine_rotation>[0.483973754699561 -0.0778355866622173 -0.00735357792021135]</Affine_rotation>
+      <Affine_scaling>[1.09324054094834 1.04694411169059 1.13800332108013]</Affine_scaling>
+      <Affine_shearing>[0.00637517255038423 0.00220673461203833 -0.0522074202514172]</Affine_shearing>
+      <Affine0_translation>[0.390483462360482 14.7370278803316 -7.3168349324167]</Affine0_translation>
+      <Affine0_rotation>[0.483973754699561 -0.0778355866622173 -0.00735357792021135]</Affine0_rotation>
+      <Affine0_scaling>[1.09324054094834 1.04694411169059 1.13800332108013]</Affine0_scaling>
+      <Affine0_shearing>[0.00637517255038423 0.00220673461203833 -0.0522074202514172]</Affine0_shearing>
+   </SPMpreprocessing>
+   <filedata>
+      <file>sub-control09_T1w</file>
+      <fname>sub-control09_T1w.nii</fname>
+      <F>sub-control09_T1w.nii</F>
+      <Fm>mri/msub-control09_T1w.nii</Fm>
+      <Fp0>mri/p0sub-control09_T1w.nii</Fp0>
+      <fnames>/sub-control09_T1w</fnames>
+   </filedata>
+   <parameter>
+      <opts>
+         <tpm>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/tpm/TPM.nii</item>
+         </tpm>
+         <ngaus>[1 1 2 3 4 2]</ngaus>
+         <affreg>mni</affreg>
+         <warpreg>[0 0.001 0.5 0.05 0.2]</warpreg>
+         <tol>0.0001</tol>
+         <accstr>0.5</accstr>
+         <biasstr>0.5</biasstr>
+         <biasreg>0.001</biasreg>
+         <biasfwhm>60</biasfwhm>
+         <samp>3</samp>
+         <redspmres>0</redspmres>
+         <fwhm>1</fwhm>
+         <biasacc>0</biasacc>
+      </opts>
+      <extopts>
+         <uhrlim>1.4</uhrlim>
+         <gcutstr>2</gcutstr>
+         <cleanupstr>0.5</cleanupstr>
+         <NCstr>-Inf</NCstr>
+         <LASstr>0.5</LASstr>
+         <BVCstr>0.5</BVCstr>
+         <regstr>0.5</regstr>
+         <WMHC>2</WMHC>
+         <WMHCstr>0.5</WMHCstr>
+         <SLC>0</SLC>
+         <mrf>1</mrf>
+         <restype>optimal</restype>
+         <resval>[1 0.3]</resval>
+         <bids_folder>../derivatives/CAT12.9_2566</bids_folder>
+         <bids_yes>0</bids_yes>
+         <nproc>8</nproc>
+         <species>human</species>
+         <APP>1070</APP>
+         <setCOM>1</setCOM>
+         <vox>1.5</vox>
+         <bb>12</bb>
+         <shootingsurf>Template_T1</shootingsurf>
+         <pth_templates>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym</pth_templates>
+         <darteltpm>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_1_Dartel.nii</item>
+         </darteltpm>
+         <shootingtpm>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_0_GS.nii</item>
+         </shootingtpm>
+         <shootingT1>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_T1_masked.nii</item>
+         </shootingT1>
+         <brainmask>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/brainmask.nii</item>
+         </brainmask>
+         <T1>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/T1.nii</item>
+         </T1>
+         <cat12atlas>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/cat.nii</item>
+         </cat12atlas>
+         <pbtres>1</pbtres>
+         <SRP>22</SRP>
+         <reduce_mesh>1</reduce_mesh>
+         <vdist>2</vdist>
+         <pbtlas>0</pbtlas>
+         <thick_measure>1</thick_measure>
+         <thick_limit>5</thick_limit>
+         <close_parahipp>0</close_parahipp>
+         <scale_cortex>0.7</scale_cortex>
+         <add_parahipp>0.1</add_parahipp>
+         <colormap>BCGWHw</colormap>
+         <report/>
+         <verb>2</verb>
+         <ignoreErrors>1</ignoreErrors>
+         <expertgui>1</expertgui>
+         <subfolders>1</subfolders>
+         <experimental>0</experimental>
+         <print>2</print>
+         <fontsize>10</fontsize>
+         <send_info>1</send_info>
+         <gifti_dat>1</gifti_dat>
+         <atlas>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/neuromorphometrics.nii</td>
+               <td>0</td>
+               <td>
+                  <item>csf</item>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/lpba40.nii</td>
+               <td>0</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/cobra.nii</td>
+               <td>0</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/hammers.nii</td>
+               <td>0</td>
+               <td>
+                  <item>csf</item>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/thalamus.nii</td>
+               <td>0</td>
+               <td>
+                  <item>gm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/thalamic_nuclei.nii</td>
+               <td>0</td>
+               <td>
+                  <item>gm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/suit.nii</td>
+               <td>0</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/ibsr.nii</td>
+               <td>0</td>
+               <td>
+                  <item>csf</item>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/aal3.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/mori.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/anatomy3.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/julichbrain.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Tian_Subcortex_S4_7T.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Schaefer2018_100Parcels_17Networks_order.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Schaefer2018_200Parcels_17Networks_order.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Schaefer2018_400Parcels_17Networks_order.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+            <tr>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Schaefer2018_600Parcels_17Networks_order.nii</td>
+               <td>1</td>
+               <td>
+                  <item>gm</item>
+                  <item>wm</item>
+               </td>
+               <td>[false]</td>
+            </tr>
+         </atlas>
+         <satlas>
+            <tr>
+               <td>Desikan</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.aparc_a2009s.freesurfer.annot</td>
+               <td>0</td>
+               <td>1</td>
+            </tr>
+            <tr>
+               <td>Destrieux</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.aparc_DK40.freesurfer.annot</td>
+               <td>0</td>
+               <td>1</td>
+            </tr>
+            <tr>
+               <td>HCP</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.aparc_HCP_MMP1.freesurfer.annot</td>
+               <td>0</td>
+               <td>0</td>
+            </tr>
+            <tr>
+               <td>Schaefer2018_100P_17N</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.Schaefer2018_100Parcels_17Networks_order.annot</td>
+               <td>1</td>
+               <td>0</td>
+            </tr>
+            <tr>
+               <td>Schaefer2018_200P_17N</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.Schaefer2018_200Parcels_17Networks_order.annot</td>
+               <td>0</td>
+               <td>0</td>
+            </tr>
+            <tr>
+               <td>Schaefer2018_400P_17N</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.Schaefer2018_400Parcels_17Networks_order.annot</td>
+               <td>1</td>
+               <td>0</td>
+            </tr>
+            <tr>
+               <td>Schaefer2018_600P_17N</td>
+               <td>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/atlases_surfaces/lh.Schaefer2018_600Parcels_17Networks_order.annot</td>
+               <td>1</td>
+               <td>0</td>
+            </tr>
+         </satlas>
+         <LAB>
+            <NB>0</NB>
+            <CT>1</CT>
+            <CB>3</CB>
+            <BG>5</BG>
+            <BV>7</BV>
+            <TH>9</TH>
+            <ON>11</ON>
+            <MB>13</MB>
+            <BS>13</BS>
+            <VT>15</VT>
+            <NV>17</NV>
+            <HC>19</HC>
+            <HD>21</HD>
+            <HI>23</HI>
+            <PH>25</PH>
+            <LE>27</LE>
+         </LAB>
+         <new_release>0</new_release>
+         <lazy>0</lazy>
+         <affmod>0</affmod>
+         <regmethod>
+            <shooting>
+               <shootingtpm>
+                  <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_0_GS.nii</item>
+               </shootingtpm>
+               <regstr>0.5</regstr>
+            </shooting>
+         </regmethod>
+         <restypes>
+            <optimal>[1 0.3]</optimal>
+         </restypes>
+         <LASmyostr>0</LASmyostr>
+         <pbtmethod>pbt2x</pbtmethod>
+         <darteltpms>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_1_Dartel.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_2_Dartel.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_3_Dartel.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_4_Dartel.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_5_Dartel.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_6_Dartel.nii</item>
+         </darteltpms>
+         <shootingtpms>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_0_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_1_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_2_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_3_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_4_GS.nii</item>
+         </shootingtpms>
+         <templates>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_0_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_1_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_2_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_3_GS.nii</item>
+            <item>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/templates_MNI152NLin2009cAsym/Template_4_GS.nii</item>
+         </templates>
+         <inv_weighting>0</inv_weighting>
+         <AMAPframing>1</AMAPframing>
+      </extopts>
+   </parameter>
+   <qualitymeasures>
+      <software>
+         <version_segment>1639</version_segment>
+      </software>
+      <SurfaceEulerNumber>36</SurfaceEulerNumber>
+      <SurfaceDefectArea>2.60574280607547</SurfaceDefectArea>
+      <SurfaceDefectNumber>11</SurfaceDefectNumber>
+      <SurfaceIntensityRMSE>0.104047916829586</SurfaceIntensityRMSE>
+      <SurfacePositionRMSE>0.123237535357475</SurfacePositionRMSE>
+      <res_vx_vol>[0.999999990625685 0.999999975501884 1.19999995627443]</res_vx_vol>
+      <res_vx_voli>[0.99999999073296 0.999999975544447 1.19999995418252]</res_vx_voli>
+      <res_RMS>1.07082520006983</res_RMS>
+      <res_BB>0</res_BB>
+      <res_ECR>0.402795553207397</res_ECR>
+      <tissue_mn>[0.542272090911865 144.981231689453 288.67626953125 422.460998535156]</tissue_mn>
+      <tissue_mnr>[0.00128360267262906 0.343182533979416 0.68332052230835 1]</tissue_mnr>
+      <tissue_weighting>T1</tissue_weighting>
+      <tissue_std>[0.420177590774373 0.106704277686362 0.0968857685878022 0.0532734534191899]</tissue_std>
+      <tissue_stdr>[0.000995873240754008 0.000252902449574322 0.000229631346883252 0.000126264727441594]</tissue_stdr>
+      <contrast>133.956680297852</contrast>
+      <contrastr>0.317086488008499</contrastr>
+      <NCR>0.0761613920331001</NCR>
+      <ICR>0.239330857992172</ICR>
+   </qualitymeasures>
+   <qualityratings>
+      <res_vx_vol>[1.99999998125137 1.99999995100377 2.39999991254886]</res_vx_vol>
+      <res_RMS>2.14165040013966</res_RMS>
+      <res_ECR>2.58740305900574</res_ECR>
+      <res_BB>1</res_BB>
+      <tissue_mn>[1.36538648605347 8.62400054931641 8.62400054931641 8.62400054931641]</tissue_mn>
+      <tissue_std>[6.50725391093411 1.00428227834089 1.00092420505158 1.20526142461432]</tissue_std>
+      <contrast>-2003.35034179688</contrast>
+      <contrastr>1.24370265007019</contrastr>
+      <NCR>1.42436681069624</NCR>
+      <ICR>1.05339992046356</ICR>
+      <SurfaceEulerNumber>2.73469387755102</SurfaceEulerNumber>
+      <SurfaceDefectArea>1.65143570151887</SurfaceDefectArea>
+      <SurfaceDefectNumber>1.55</SurfaceDefectNumber>
+      <SurfaceIntensityRMSE>2.08095836639404</SurfaceIntensityRMSE>
+      <SurfacePositionRMSE>2.46475076675415</SurfacePositionRMSE>
+      <SIQR>2.31423557943434</SIQR>
+      <SIQR3rms2>2.31423557943434</SIQR3rms2>
+      <SIQR4rms2>1.89867014183719</SIQR4rms2>
+      <SIQR4rms8>2.2326649833907</SIQR4rms8>
+      <IQR>1.97314592886352</IQR>
+   </qualityratings>
+   <ratings_help>
+      <qualitymeasures>
+         <res_vx_vol>voxel dimensions</res_vx_vol>
+         <res_RMS>RMS error of voxel size</res_RMS>
+         <res_ECR>normalized gradient slope of the white matter boundary</res_ECR>
+         <res_BB>brain next to the image boundary</res_BB>
+         <tissue_mn>mean within the tissue classes</tissue_mn>
+         <tissue_std>standard deviation within the tissue classes</tissue_std>
+         <contrast>contrast between tissue classes</contrast>
+         <contrastr>contrast between tissue classes</contrastr>
+         <NCR>noise to contrast ratio</NCR>
+         <ICR>inhomogeneity to contrast ratio</ICR>
+         <SurfaceEulerNumber>average Euler number (characteristic)</SurfaceEulerNumber>
+         <SurfaceDefectArea>average area of topological defects</SurfaceDefectArea>
+         <SurfaceDefectNumber>average number of defects</SurfaceDefectNumber>
+         <SurfaceIntensityRMSE>RMSE of the expected boundary intensity Ym of the IS, OS, and CS</SurfaceIntensityRMSE>
+         <SurfacePositionRMSE>RMSE of the expected boundary position Ypp of the IS, OS, and CS</SurfacePositionRMSE>
+         <SurfaceSelfIntersections>Percentual area of self-intersections of the IS and OS.</SurfaceSelfIntersections>
+      </qualitymeasures>
+      <subjectmeasures>
+         <vol_TIV>total intracranial volume (GM+WM+VT)</vol_TIV>
+         <vol_rel_CGW>relative tissue volume (CSF,GM,WM)</vol_rel_CGW>
+         <vol_rel_WMH>relative WMH volume</vol_rel_WMH>
+         <surf_TSA>total surface area</surf_TSA>
+      </subjectmeasures>
+   </ratings_help>
+   <software>
+      <version_segment>1639</version_segment>
+      <system>MAC</system>
+      <version_spm>7771</version_spm>
+      <version_matlab>23.2</version_matlab>
+      <version_cat>12.9</version_cat>
+      <revision_cat>2566</revision_cat>
+      <function>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/cat_vol_qa202205.m</function>
+      <markdefs>/Users/shlok/cat12_mcr/spm12.app/Contents/Resources/spm12_mcr/Users/gaser/spm/spm12/toolbox/cat12/cat_stat_marks.m</markdefs>
+      <qamethod>cat12</qamethod>
+      <date>20261215-045757</date>
+   </software>
+   <subjectmeasures>
+      <software>
+         <version_segment>1639</version_segment>
+      </software>
+      <qualitymeasures>
+         <software>
+            <version_segment>1639</version_segment>
+         </software>
+         <SurfaceEulerNumber>36</SurfaceEulerNumber>
+         <SurfaceDefectArea>2.60574280607547</SurfaceDefectArea>
+         <SurfaceDefectNumber>11</SurfaceDefectNumber>
+         <SurfaceIntensityRMSE>0.104047916829586</SurfaceIntensityRMSE>
+         <SurfacePositionRMSE>0.123237535357475</SurfacePositionRMSE>
+      </qualitymeasures>
+      <EC_abs>36</EC_abs>
+      <defect_size>2.60574280607547</defect_size>
+      <vol_abs_CGW>[218.35449253477 712.441967596224 500.18805815221 0 0]</vol_abs_CGW>
+      <vol_abs_WMH>1.43341166163809</vol_abs_WMH>
+      <vol_rel_WMH>0.00100169613529977</vol_rel_WMH>
+      <surf_TSA>1727.84317592807</surf_TSA>
+      <vol_TIV>1430.9845182832</vol_TIV>
+      <vol_rel_CGW>[0.152590394756148 0.497868396543495 0.349541208700358 0 0]</vol_rel_CGW>
+      <dist_thickness>
+         <item>[2.37650593586727 0.710385854511086]</item>
+      </dist_thickness>
+      <dist_thickness_kmeans>[2.43586587905884 0.710385854511086 1]</dist_thickness_kmeans>
+      <dist_thickness_kmeans_inner3>[1.68806370004789 0.271188626543038 0.262169515585261;2.43332214957728 0.192956907991639 0.451033595552138;3.09625509579529 0.266493999551088 0.286796888862601]</dist_thickness_kmeans_inner3>
+      <dist_thickness_kmeans_outer2>[0.722658813765035 0.235553882133155 0.632448824867324;4.04449739427653 0.365733845463777 0.367551175132676]</dist_thickness_kmeans_outer2>
+   </subjectmeasures>
+   <subjectratings>
+      <vol_TIV>1.02283868529337</vol_TIV>
+      <vol_rel_CGW>[0.590344733407825 6.79145827125529 4.12753607579666 -2.15014367816092 -2.15014367816092]</vol_rel_CGW>
+      <vol_rel_WMH>1.10016961352998</vol_rel_WMH>
+      <surf_TSA>8.53392805125889</surf_TSA>
+      <SQR>5.56677553554291</SQR>
+   </subjectratings>
+   <ppe>
+      <affreg>
+         <skullstrippedBGth>1.96934963364038</skullstrippedBGth>
+         <skullstrippedpara>[0 1 0 13841.2022268194 0.412560449647054]</skullstrippedpara>
+         <skullstripped>[false]</skullstripped>
+         <highBGpara>[0.00463418383151293 0 0.0149420043453574]</highBGpara>
+         <highBG>[false]</highBG>
+         <Affine_catfinal>[1.11069407237766 0.00495090806741176 -0.0955331026597019 0.260516162779931;0.0337693922957161 0.943110589399693 0.492282236858715 15.9107856461169;0.0545200977064359 -0.483433487670898 1.01940772513289 -6.92562936276728;0 0 0 1]</Affine_catfinal>
+      </affreg>
+      <SPMvols0>[871.465603220639 425.810035264981 416.38649711904 488.53301428437 1952.97306898552 10248.6964960207]</SPMvols0>
+      <SPMvols1>[758.903305431946 399.83650301493 228.942675302851 472.451349558351 1218.17685358489 10763.0872825634]</SPMvols1>
+      <tths>
+         <gintnorm>
+            <T3th>[108.603500366211 264.885589599609 398.175598144531]</T3th>
+            <Tth>
+               <T3th>[0 0 4.25205850601196 108.603500366211 264.885589599609 398.175598144531 542.961669921875 1220.70166015625]</T3th>
+               <T3thx>[0 0.02 0.05 1 2 3 4 5]</T3thx>
+            </Tth>
+         </gintnorm>
+      </tths>
+      <reginitp>
+         <opt>
+            <nits>8</nits>
+            <vxreg>1.5</vxreg>
+            <rres>2</rres>
+            <stepsize>0.5</stepsize>
+            <resfac>[1.5 1.25 1 1 1]</resfac>
+            <ll1th>0.01</ll1th>
+            <ll3th>[0.02 0.02 0.02 0.02 0.02;0.02 0.02 0.02 0.02 0.02;0.02 0.02 0.02 0.02 0.02;0.02 0.02 0.02 0.02 0.02;0.02 0.02 0.02 0.02 0.02]</ll3th>
+            <regstr>13</regstr>
+         </opt>
+         <fast>0</fast>
+         <clsn>2</clsn>
+         <regra>1</regra>
+         <testfolder>Shooting_Template_0_GS_tr1.5_rr3.0-2.0_or1.5_regstr13.0</testfolder>
+         <dtc>[0.0184811633080244 0.0310895945876837 0.0395633727312088 0.054582055658102 0.0601417608559132 0.0601417608559132]</dtc>
+         <ll>[0.079631523019364 0 0.079631523019364 0;0.0746936574974599 0.00123450644179958 0.0759281639392595 1363.25805664062;0.0724996089292198 0.00147937853074534 0.0739789874599652 3194.17944335938;0.0649928953062707 0.00266624594173607 0.0676591412480067 5756.78759765625;0.0619666631120041 0.00339559606756476 0.0653622591795688 7331.5537109375;0.185899989336012 0.0101867882026943 0.196086777538706 7331.5537109375]</ll>
+         <rmsdtc>[0.0427591092884541 0.0382751896977425 0.0532929748296738 0.0834640935063362 0.095801092684269 0.095801092684269]</rmsdtc>
+         <rmsgdt>[0.0306298471987247 0.0141630955040455 0.0263735186308622 0.0554271675646305 0.0675626546144485 0.0675626546144485]</rmsgdt>
+         <rmsdt>0.095801092684269</rmsdt>
+         <dt>0.0601417608559132</dt>
+      </reginitp>
+      <Affine_SPMfinal>[1.08583567410742 0.00387737317666577 -0.107745344585348 0.495448660805996;0.0459673491660074 0.940119497106357 0.470702890603794 15.4766683769798;0.0706115179562292 -0.488135239965397 1.05484356338541 -6.80322205880213;0 0 0 1]</Affine_SPMfinal>
+      <reg>
+         <opt>
+            <nits>64</nits>
+            <vxreg>1.5</vxreg>
+            <rres>1.5</rres>
+            <stepsize>0.25</stepsize>
+            <resfac>[1.66666666666667 1.5 1.33333333333333 1.16666666666667 1]</resfac>
+            <ll1th>0.051</ll1th>
+            <ll3th>[0.0501 0.0501 0.0501 0.0501 0.0501;0.0501 0.0501 0.0501 0.0501 0.0501;0.0501 0.0501 0.0501 0.0501 0.0501;0.0501 0.0501 0.0501 0.0501 0.0501;0.0501 0.0501 0.0501 0.0501 0.0501]</ll3th>
+            <regstr>0.5</regstr>
+         </opt>
+         <fast>0</fast>
+         <clsn>2</clsn>
+         <regra>1</regra>
+         <testfolder>Shooting_Template_0_GS_tr1.5_rr2.5-1.5_or1.5_regstr0.5</testfolder>
+         <dtc>[0.00683500710874796 0.0222437921911478 0.0317677594721317 0.0404612645506859 0.0476548224687576 0.0524780489504337]</dtc>
+         <ll>[0.0800711529266663 0 0.0800711529266663 0;0.220770146520147 0.00794373664529915 0.228713883165446 4066.2001953125;0.207366323265417 0.0123847281968343 0.219751051462252 8913.4375;0.18860874737543 0.0162496267900168 0.204858374165447 17521.517578125;0.172446309435546 0.0200458353388367 0.192492144774382 35067.2421875;0.172446309435546 0.0200458353388367 0.192492144774382 35067.2421875]</ll>
+         <rmsdtc>[0.00806095451116562 0.0268825497478247 0.0415848940610886 0.0656356737017632 0.0906639471650124 0.0971098020672798]</rmsdtc>
+         <rmsgdt>[0.00260219001211226 0.0100624402984977 0.0239793453365564 0.0445662029087543 0.0641188323497772 0.070009209215641]</rmsgdt>
+         <rmsdt>0.0971098020672798</rmsdt>
+         <dt>0.0524780489504337</dt>
+      </reg>
+   </ppe>
+   <catlog>
+      <item>------------------------------------------------------------------------</item>
+      <item>CAT12.9 r2566: 1/1: sub-control09_T1w.n</item>
+      <item>------------------------------------------------------------------------</item>
+      <item>SANLM denoising (medium) 8s</item>
+      <item>Affine preprocessing (APP)</item>
+      <item>Initialize 2s</item>
+      <item>Estimate background 1s</item>
+      <item>Initial correction 2s</item>
+      <item>Refine background 1s</item>
+      <item>Final correction 2s</item>
+      <item>Final scaling 2s</item>
+      <item>11s</item>
+      <item>Correct center-of-mass 1s</item>
+      <item>Affine registration 3s</item>
+      <item>SPM preprocessing 1 (estimate 1 - TPM registration): 16s</item>
+      <item>SPM preprocessing 1 (estimate 2): 18s</item>
+      <item>SPM preprocessing 2 (write)</item>
+      <item>Write Segmentation 7s</item>
+      <item>Update Segmentation 4s</item>
+      <item>Update Skull-Stripping 6s</item>
+      <item>Update probability maps 1s</item>
+      <item>18s</item>
+      <item>Global intensity correction 2s</item>
+      <item>SANLM denoising after intensity normalization (medium) 2s</item>
+      <item>Fast Optimized Shooting registration 1s</item>
+      <item>15s</item>
+      <item>Local adaptive segmentation (LASstr=0.50)</item>
+      <item>Prepare maps 0s</item>
+      <item>Prepare partitions 1s</item>
+      <item>Prepare segments (LASmod = 1.10) 2s</item>
+      <item>Estimate local tissue thresholds (WM) 7s</item>
+      <item>Estimate local tissue thresholds (GM) 9s</item>
+      <item>Intensity transformation 0s</item>
+      <item>SANLM denoising after LAS (medium) 9s</item>
+      <item>29s</item>
+      <item>ROI segmentation (partitioning)</item>
+      <item>Atlas -&gt; subject space 1s</item>
+      <item>Major structures 2s</item>
+      <item>Ventricle detection 3s</item>
+      <item>Blood vessel detection 2s</item>
+      <item>WMH detection (WMHCstr=0.47 &gt; WMHCstr'=0.00) 3s</item>
+      <item>Manual stroke lesion detection 0s</item>
+      <item>Closing of deep structures 0s</item>
+      <item>Side alignment 0s</item>
+      <item>Final corrections 0s</item>
+      <item>12s</item>
+      <item>Apply enhanced blood vessel correction 0s</item>
+      <item>Amap using initial SPM12 segmentations (MRF filter strength 0.06) 6s</item>
+      <item>AMAP peaks: [CSF,GM,WM] = [0.36Â±0.06,0.67Â±0.08,0.98Â±0.05]</item>
+      <item>Final cleanup (gcutstr=0.23)</item>
+      <item>Level 1 cleanup (ROI estimation) 1s</item>
+      <item>Level 1 cleanup (brain masking) 0s</item>
+      <item>Level 2 cleanup (CSF correction) 0s</item>
+      <item>Level 3 cleanup (CSF/WM PVE) 0s</item>
+      <item>2s</item>
+      <item>1s</item>
+      <item>Write result maps 6s</item>
+      <item>Surface and thickness estimation</item>
+      <item>lh:</item>
+      <item>Thickness estimation (1.00 mmÂ³)</item>
+      <item>WM distance: 1s</item>
+      <item>CSF distance: 1s</item>
+      <item>PBT2x thickness: 3s</item>
+      <item>4s</item>
+      <item>Create initial surface 10s</item>
+      <item>Topology correction: 25s</item>
+      <item>Surface refinement: 34s</item>
+      <item>Reduction of surface collisions with optimization: 28s</item>
+      <item>Spherical mapping with areal smoothing 21s</item>
+      <item>Spherical registration 93s</item>
+      <item>rh:</item>
+      <item>Thickness estimation (1.00 mmÂ³)</item>
+      <item>WM distance: 1s</item>
+      <item>CSF distance: 1s</item>
+      <item>PBT2x thickness: 3s</item>
+      <item>4s</item>
+      <item>Create initial surface 10s</item>
+      <item>Topology correction: 26s</item>
+      <item>Surface refinement: 28s</item>
+      <item>Reduction of surface collisions with optimization: 27s</item>
+      <item>Spherical mapping with areal smoothing 20s</item>
+      <item>Spherical registration 90s</item>
+      <item>Final surface processing results:</item>
+      <item>Average thickness (FS): 2.3767 Â± 0.7101 mm</item>
+      <item>Surface intensity / position RMSE: 0.1040 / 0.1232</item>
+      <item>Euler number / defect number / defect size: 36.0 / 11.0 / 2.61%</item>
+      <item>Display thickness: /Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/surf/lh.thickness.sub-control09_T1w</item>
+      <item>Display thickness: /Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/surf/rh.thickness.sub-control09_T1w</item>
+      <item>Show surfaces in orthview: sub-control09_T1w.nii</item>
+      <item>Surface and thickness estimation takes 437s</item>
+      <item>ROI estimation in native space</item>
+      <item>ROI estimation of 'thalamic_nuclei' atlas 0s</item>
+      <item>ROI estimation of 'cobra' atlas 1s</item>
+      <item>ROI estimation of 'neuromorphometrics' atlas 5s</item>
+      <item>ROI estimation of 'lpba40' atlas 1s</item>
+      <item>ROI estimation of 'hammers' atlas 3s</item>
+      <item>ROI estimation of 'thalamus' atlas 0s</item>
+      <item>ROI estimation of 'suit' atlas 1s</item>
+      <item>ROI estimation of 'ibsr' atlas 1s</item>
+      <item>ROI estimation of 'aal3' atlas 1s</item>
+      <item>ROI estimation of 'mori' atlas 2s</item>
+      <item>ROI estimation of 'anatomy3' atlas 2s</item>
+      <item>ROI estimation of 'julichbrain' atlas 3s</item>
+      <item>ROI estimation of 'Schaefer2018_100Parcels_17Networks_order' atlas 1s</item>
+      <item>ROI estimation of 'Schaefer2018_200Parcels_17Networks_order' atlas 2s</item>
+      <item>ROI estimation of 'Schaefer2018_400Parcels_17Networks_order' atlas 7s</item>
+      <item>ROI estimation of 'Schaefer2018_600Parcels_17Networks_order' atlas 7s</item>
+      <item>Write results 8s</item>
+      <item>38s</item>
+      <item>Quality check 1s</item>
+      <item>/Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/report/catreport_sub-control09_T1w.pdf</item>
+      <item>------------------------------------------------------------------------</item>
+      <item>CAT preprocessing takes 11 minute(s) and 35 second(s).</item>
+      <item>Image Quality Rating (IQR): 85.27% (B)</item>
+      <item>GM volume (GMV): 49.79% (712.44 / 1430.98 ml)</item>
+      <item>GM thickness (GMT): 2.38 Â± 0.71 mm</item>
+      <item>Segmentations are saved in /Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/mri</item>
+      <item>Reports are saved in /Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/report</item>
+      <item>Labels are saved in /Users/shlok/Desktop/sa(d)i/processed/ds000171/cat12/sub-control09/label</item>
+      <item>------------------------------------------------------------------------</item>
+   </catlog>
+</S>
