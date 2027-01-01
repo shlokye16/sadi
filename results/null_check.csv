@@ -1,0 +1,25 @@
+# SYNTHETIC DATA. False positive rates on random noise. No value here describes a patient.
+# Tests are the ones the group comparisons run.
+data,analysis,test,noise,draws,false_positive_rate,verdict,family_size,family_rate,family_verdict
+SYNTHETIC,dementia,OASIS-1 AD against controls,normal,10000,0.0514,near 5%,3.0,0.0451,ok
+SYNTHETIC,dementia,OASIS-1 AD against controls,heavy tails,10000,0.0527,near 5%,3.0,0.0486,ok
+SYNTHETIC,dementia,OASIS-2 slope difference,normal,1000,0.05,near 5%,,,
+SYNTHETIC,dementia,OASIS-2 slope difference,heavy tails,998,0.04609218436873747,near 5%,,,
+SYNTHETIC,psychiatric,SCHZ structure,normal,10000,0.0497,near 5%,3.0,0.0445,ok
+SYNTHETIC,psychiatric,SCHZ structure,heavy tails,10000,0.0482,near 5%,3.0,0.0455,ok
+SYNTHETIC,psychiatric,BIPOLAR structure,normal,10000,0.0514,near 5%,3.0,0.0477,ok
+SYNTHETIC,psychiatric,BIPOLAR structure,heavy tails,10000,0.0499,near 5%,3.0,0.0448,ok
+SYNTHETIC,psychiatric,ADHD structure,normal,10000,0.0491,near 5%,3.0,0.0485,ok
+SYNTHETIC,psychiatric,ADHD structure,heavy tails,10000,0.0484,near 5%,3.0,0.0463,ok
+SYNTHETIC,psychiatric,SCHZ connectivity,normal,10000,0.0503,near 5%,2.0,0.0475,ok
+SYNTHETIC,psychiatric,SCHZ connectivity,heavy tails,10000,0.0517,near 5%,2.0,0.0466,ok
+SYNTHETIC,psychiatric,BIPOLAR connectivity,normal,10000,0.0467,near 5%,2.0,0.0475,ok
+SYNTHETIC,psychiatric,BIPOLAR connectivity,heavy tails,10000,0.0533,near 5%,2.0,0.0507,ok
+SYNTHETIC,psychiatric,ADHD connectivity,normal,10000,0.0505,near 5%,2.0,0.0508,ok
+SYNTHETIC,psychiatric,ADHD connectivity,heavy tails,10000,0.051,near 5%,2.0,0.0522,ok
+SYNTHETIC,depression,"group by stimulus, 14 regions",normal,10000,0.0496,near 5%,14.0,0.0456,ok
+SYNTHETIC,depression,"music against tones, patients",normal,10000,0.0454,near 5%,3.0,0.0462,ok
+SYNTHETIC,depression,"music against tones, controls",normal,10000,0.0507,near 5%,3.0,0.0494,ok
+SYNTHETIC,depression,"group by stimulus, 14 regions",heavy tails,10000,0.0453,near 5%,14.0,0.0322,ok
+SYNTHETIC,depression,"music against tones, patients",heavy tails,10000,0.0464,near 5%,3.0,0.0389,ok
+SYNTHETIC,depression,"music against tones, controls",heavy tails,10000,0.044,near 5%,3.0,0.0382,ok

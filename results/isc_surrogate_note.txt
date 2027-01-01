@@ -1,0 +1,17 @@
+ISC null tests
+
+Healthy music fMRI (ds000113b, analyzing/music_fmri.py)
+Clip test. 1000 shuffles of the clip labels, separate for each person.
+Time series test. 1000 random circular time shifts of each run, at least 10 volumes either way.
+p = (1 + draws at or above the observed value) / (1 + draws). Benjamini Hochberg across the three systems.
+Sound switching on and off can produce a shared time series, so this test alone does not show that a region
+tells clips apart.
+
+EEG (NMED T, H, M and E, made by the nulls mode of each extract/xtnmed script)
+Circular shift surrogates. Each draw rolls every listener by a separate lag, so that alignment between
+listeners is lost and each recording keeps its own structure. The spatial filter is fitted again on every draw.
+Draws found in the saved files: NMED T 500, NMED H 500, NMED M 500, NMED E 500.
+Clean pathway only. The raw pathway has no surrogates.
+p = (1 + draws at or above the observed value) / (1 + draws), so the smallest possible p is 0.002.
+
+These ISC nulls are documented here and not simulated by analyzing/synthetic_check.py.
