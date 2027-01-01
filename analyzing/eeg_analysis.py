@@ -1,7 +1,7 @@
 """Do healthy listeners' brain waves share a response to music? (NMED)
 
-Fixed in audoc.txt: a dataset shows a shared response when it beats its surrogate null (p < .05).
-The rules do not name the items below, so this script fixes them before any test is run:
+A dataset shows a shared response when it beats its surrogate null (p < .05).
+Other settings:
   measure: leave one out spatial filter ISC (main measure of the extraction), the other three sit beside it.
   dataset test: intact music only, averaged over its blocks, against the same average of each surrogate draw.
   p = (1 + draws at or above the observed value) / (1 + draws).
@@ -23,7 +23,7 @@ DATASETS = {"t": (["song_id"], lambda f: f.song_id.notna()),
             "m": (["stim_id"], lambda f: f.stim_id == 21),
             "e": (["condition"], lambda f: f.condition == 22)}
 E_NAMES = {122: "noise before intact", 22: "intact", 123: "noise before scrambled", 23: "scrambled"}
-HEAD = ("# Healthy listeners, EEG, supporting evidence only. NMED T and NMED E were already seen (audoc.txt).\n"
+HEAD = ("# Healthy listeners, EEG, supporting evidence only. NMED T and NMED E were already seen.\n"
         "# The extraction also printed a chance level pass count for all four sets, so none is a blind test.\n")
 
 

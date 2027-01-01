@@ -1,7 +1,7 @@
 """Do healthy listeners' music areas respond to the music? (ds000113b)
 Does depression change that response? (ds000171, collected by Lepping and colleagues, 2016, PLOS ONE)
 
-Healthy listeners, rules fixed before the first run (audoc.txt):
+Healthy listeners:
   1. Main test, clips. One response per clip in each run (the 6 s clip, standard double gamma
      response shape), with the catch question and six head movement traces as nuisance. Runs are
      averaged. Each person's 25 clip profile is correlated with the mean profile of everyone else.
@@ -19,16 +19,16 @@ Healthy listeners, rules fixed before the first run (audoc.txt):
   4. Both tests: three systems, Benjamini Hochberg within each test. Both are reported whatever they
      show. Regions are descriptive.
 Already seen: the mean music response per region, made during extraction.
-Choices the rules leave open: percent signal change, drift as cosines slower than 128 s, 4 s
+Other settings: percent signal change, drift as cosines slower than 128 s, 4 s
 question window, shifts of at least 20 s, 95% CI as a t interval across people (approximate, they
 share a comparison group).
 
-Depression, rules fixed before any group result (audoc.txt):
+Depression:
   1. Main test. Patients minus controls on music minus nonmusical sounds in each of the 14 frozen
      regions, adjusted for age, sex, head movement and run order. BH across the 14 regions.
   2. Added test. Music minus tones against zero in the three systems, patients and controls apart,
      BH across the three. Nonmusical minus tones and the group difference are descriptive.
-Choices the rules leave open: head movement is a person's mean FD over the five runs, and group d is the
+Other settings: head movement is a person's mean FD over the five runs, and group d is the
 adjusted difference over the residual SD.
 """
 import numpy as np
@@ -237,7 +237,7 @@ def depression_data(W):
                         "music_first": (first.groupby("subject_id")["task"].first() == "music").astype(int)}).sort_index()
     assert (cov.index.equals(Y["music"].index) and cov.notna().all().all() and cov["fd"].max() <= 0.5
             and cov["patient"].value_counts().to_dict() == {0: 20, 1: 19}
-            and cov.groupby("patient")["music_first"].sum().to_dict() == {0: 11, 1: 10}), "sample differs from the rules"
+            and cov.groupby("patient")["music_first"].sum().to_dict() == {0: 11, 1: 10}), "sample differs from the expected one"
     return Y, cov
 
 

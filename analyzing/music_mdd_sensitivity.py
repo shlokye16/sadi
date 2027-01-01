@@ -1,9 +1,9 @@
 """Does the right hippocampus result in depression rest on one person or on the covariates? (ds000171)
 
 Added after the depression results were seen. It is post hoc. It can only support or weaken that one
-result, and the main test (music_fmri.py) stays as its rules define it.
+result, and the main test (music_fmri.py) stays as it is.
 
-Rules fixed before this script was first run:
+Rules:
   1. Leave one person out. Refit the main test in all 14 regions 39 times, BH across the 14 each time.
   2. No covariates. Patients minus controls on music minus nonmusical sounds, BH across the 14.
   R_HIP "holds" if q < .05 with the same sign in every fit of 1 and in 2. Anything else is "fragile",

@@ -1,7 +1,7 @@
 """Is the weaker hippocampus and amygdala link special to auditory cortex? (ds000030)
 
 Added after the psychiatric results were seen. Not preregistered.
-Reading rules, written before the first run:
+Reading rules:
   1. The calls in results/psychiatric_connectivity.csv are final. Nothing here changes them.
   2. Every patient group and both seeds are written out, whatever they show.
   3. auditory_minus_other: coef < 0 with q < .05 reads "larger drop for auditory";
