@@ -31,6 +31,10 @@ def read(name):
     return pd.read_csv(OUT / f"{name}.csv", comment="#")
 
 
+def q_text(q):
+    return "q < .001" if q < 0.001 else f"q = {q:.3g}".replace("0.", ".")
+
+
 def cells():
     out = {(row, col): NA for row in ROWS for col in COLS}
     clips = read("music_isc").set_index("unit")
@@ -46,7 +50,7 @@ def cells():
                              ("none", "no response found"))
         r = response.loc[u]
         out[u, "depression"] = (("music" if r["call"] == "music drives this system" else "none"),
-                                f"{r['beta']:.2g}% (q {r['q_fdr']:.3g})")
+                                f"{r['beta']:.2g}% ({q_text(r['q_fdr'])})")
         differences = [("dementia", dementia.loc[u]), *((g, volume.loc[(u, g)]) for g in ("SCHZ", "BIPOLAR", "ADHD"))]
         for col, r in differences:
             word = "smaller" if r["cohen_d"] < 0 else "larger"

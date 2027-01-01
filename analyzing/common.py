@@ -26,6 +26,12 @@ SEED = 1605  # every shuffle and random draw in analyzing/
 TIV = "cat12_vol_TIV"
 
 
+def label(unit):
+    """Readable name of an area or area group, for figure axes."""
+    return {"auditory": "Auditory areas", "limbic": "Limbic areas",
+            "music_all": "All 14 areas"}.get(unit, unit.replace("_", " "))
+
+
 def load_rois():
     assert hashlib.sha256(FROZEN.read_bytes()).hexdigest() == SHA256, "frozen ROI list changed"
     f = pd.read_csv(FROZEN)

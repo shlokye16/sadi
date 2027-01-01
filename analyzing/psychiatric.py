@@ -78,7 +78,7 @@ def figure(res):
                     xerr=[r["coef"] - r["ci_low"], r["ci_high"] - r["coef"]])
         ax.axvline(0, color="k", lw=0.8)
         ax.set(title=f"{seed} to auditory", xlabel="patient minus control (Fisher z, 95% CI)")
-    axes[0].set_yticks(range(len(GROUPS)), GROUPS)
+    axes[0].set_yticks(range(len(GROUPS)), ("Schizophrenia", "Bipolar", "ADHD"))
     axes[0].invert_yaxis()
     fig.tight_layout()
     save(fig, "psychiatric_seeds.png", 300)

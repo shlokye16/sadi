@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 
-from common import ALPHA, OUT, TIV, fdr, load_rois, outcomes, plt, save, standardise
+from common import ALPHA, OUT, TIV, fdr, label, load_rois, outcomes, plt, save, standardise
 
 MIN_AGE = 60
 
@@ -89,6 +89,7 @@ def figures(cs, lt, systems):
     ax = cs.set_index("unit").loc[order, "cohen_d"].plot.barh(figsize=(7, 7), color="#1f4e79")
     ax.axvline(0, color="k", lw=0.8)
     ax.invert_yaxis()
+    ax.set_yticklabels([label(u) for u in order])
     ax.set(xlabel="Volume, dementia minus healthy (Cohen's d, adjusted)", ylabel="")
     ax.figure.tight_layout()
     save(ax.figure, "structural_rois.png", 300)
@@ -97,7 +98,7 @@ def figures(cs, lt, systems):
     fig, ax = plt.subplots(figsize=(7, 7), layout="constrained")
     ax.errorbar(t["coef_sd_per_year"], range(len(t)), xerr=1.96 * t["se"], fmt="o", color="#1f4e79")
     ax.axvline(0, color="k", lw=0.8)
-    ax.set_yticks(range(len(t)), t.index)
+    ax.set_yticks(range(len(t)), [label(u) for u in t.index])
     ax.invert_yaxis()
     ax.set_xlabel("Yearly volume change, dementia minus healthy (SD per year)")
     save(fig, "trajectory_slopes.png", 300)
