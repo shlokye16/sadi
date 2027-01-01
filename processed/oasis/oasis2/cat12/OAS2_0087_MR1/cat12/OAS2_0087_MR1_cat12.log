@@ -1,0 +1,152 @@
+------------------------------------------
+Setting up environment variables
+---
+DYLD_LIBRARY_PATH is .:/Users/shlok/cat12_mcr/R2023b/runtime/maca64:/Users/shlok/cat12_mcr/R2023b/bin/maca64:/Users/shlok/cat12_mcr/R2023b/sys/os/maca64
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+SPM12, version 7771 (standalone)
+MATLAB, version 23.2.0.2515942 (R2023b) Update 7
+ ___  ____  __  __                                            
+/ __)(  _ \(  \/  )                                           
+\__ \ )___/ )    (   Statistical Parametric Mapping           
+(___/(__)  (_/\/\_)  SPM12 - https://www.fil.ion.ucl.ac.uk/spm/
+
+
+
+------------------------------------------------------------------------
+08-Dec-2026 11:30:58 - Running job #1
+------------------------------------------------------------------------
+08-Dec-2026 11:30:58 - Running 'CAT12: Segmentation'
+Uncompress OAS2_0087_MR1_T1w.nii
+
+------------------------------------------------------------------------
+CAT12.9 r2566: 1/1:                                  OAS2_0087_MR1_T1w.n
+------------------------------------------------------------------------
+SANLM denoising (medium)                                             16s
+Affine preprocessing (APP)                                        
+  Initialize                                                          2s
+  Estimate background                                                 2s
+  Initial correction                                                  4s
+  Refine background                                                   1s
+  Final correction                                                    3s
+  Final scaling                                                       3s
+                                                                     17s
+Correct center-of-mass                                                6s
+Affine registration                                                   5s
+SPM preprocessing 1 (estimate 1 - TPM registration):                 29s
+SPM preprocessing 1 (estimate 2):                                    37s
+SPM preprocessing 2 (write)                                       
+  Write Segmentation                                                 10s
+  Update Segmentation                                                 6s
+  Update Skull-Stripping                                              9s
+  Update probability maps                                             1s
+                                                                     26s
+Global intensity correction                                           3s
+SANLM denoising after intensity normalization (medium)                4s
+Fast Optimized Shooting registration                                  2s
+   24s
+Local adaptive segmentation (LASstr=0.50)                         
+  Prepare maps                                                        1s
+  Prepare partitions                                                  1s
+  Prepare segments (LASmod = 1.00)                                    4s
+  Estimate local tissue thresholds (WM)                               8s
+  Estimate local tissue thresholds (GM)                              12s
+  Intensity transformation                                            0s
+  SANLM denoising after LAS (medium)                                 14s
+                                                                     41s
+ROI segmentation (partitioning)                                   
+  Atlas -> subject space                                              2s
+  Major structures                                                    3s
+  Ventricle detection                                                 2s
+  Blood vessel detection                                              3s
+  WMH detection (WMHCstr=0.46 > WMHCstr'=0.39)                        5s
+  Manual stroke lesion detection                                      0s
+  Closing of deep structures                                          0s
+  Side alignment                                                      1s
+  Final corrections                                                   0s
+                                                                     17s
+Apply enhanced blood vessel correction                                0s
+Amap using initial SPM12 segmentations (MRF filter strength 0.06)    11s
+    AMAP peaks: [CSF,GM,WM] = [0.36±0.06,0.68±0.08,0.98±0.05]
+Final cleanup (gcutstr=0.23)                                      
+  Level 1 cleanup (ROI estimation)                                    1s
+  Level 1 cleanup (brain masking)                                     1s
+  Level 2 cleanup (CSF correction)                                    1s
+  Level 3 cleanup (CSF/WM PVE)                                        1s
+                                                                      3s
+    2s
+Write result maps                                                     9s
+Surface and thickness estimation                                  
+lh:
+  Thickness estimation (1.00 mm³)                                 
+    WM distance:                                                      2s
+    CSF distance:                                                     1s
+    PBT2x thickness:                                                  6s
+                                                                     10s
+  Create initial surface                                             16s
+  Topology correction:                                               39s
+  Surface refinement:                                                44s
+  Reduction of surface collisions with optimization:                 39s
+  Spherical mapping with areal smoothing                             32s
+  Spherical registration                                            164s
+rh:
+  Thickness estimation (1.00 mm³)                                 
+    WM distance:                                                      1s
+    CSF distance:                                                     1s
+    PBT2x thickness:                                                  4s
+                                                                      6s
+  Create initial surface                                             14s
+  Topology correction:                                               39s
+  Surface refinement:                                                43s
+  Reduction of surface collisions with optimization:                 37s
+  Spherical mapping with areal smoothing                             32s
+  Spherical registration                                            170s
+Final surface processing results: 
+  Average thickness (FS):                     1.8937 ± 0.6655 mm
+  Surface intensity / position RMSE:          0.1085 / 0.1366
+  Euler number / defect number / defect size: 16.0 / 7.5 / 1.03% 
+  Display thickness:          /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/surf/lh.thickness.OAS2_0087_MR1_T1w
+  Display thickness:          /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/surf/rh.thickness.OAS2_0087_MR1_T1w
+  Show surfaces in orthview:  OAS2_0087_MR1_T1w.nii
+Surface and thickness estimation takes                              710s
+ROI estimation in native space                                    
+  ROI estimation of 'thalamic_nuclei' atlas                           0s
+  ROI estimation of 'cobra' atlas                                     3s
+  ROI estimation of 'neuromorphometrics' atlas                       12s
+  ROI estimation of 'lpba40' atlas                                    3s
+  ROI estimation of 'hammers' atlas                                   8s
+  ROI estimation of 'thalamus' atlas                                  1s
+  ROI estimation of 'suit' atlas                                      2s
+  ROI estimation of 'ibsr' atlas                                      2s
+  ROI estimation of 'aal3' atlas                                      4s
+  ROI estimation of 'mori' atlas                                      5s
+  ROI estimation of 'anatomy3' atlas                                  7s
+  ROI estimation of 'julichbrain' atlas                               9s
+  ROI estimation of 'Schaefer2018_100Parcels_17Networks_order' atlas    4s
+  ROI estimation of 'Schaefer2018_200Parcels_17Networks_order' atlas    7s
+  ROI estimation of 'Schaefer2018_400Parcels_17Networks_order' atlas   18s
+  ROI estimation of 'Schaefer2018_600Parcels_17Networks_order' atlas   22s
+  Write results                                                      23s
+                                                                    107s
+Quality check                                                         3s
+  /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/report/catreport_OAS2_0087_MR1_T1w.pdf
+
+------------------------------------------------------------------------
+CAT preprocessing takes 20 minute(s) and 0 second(s).
+Image Quality Rating (IQR):  81.89% (B-)
+GM volume (GMV):             40.28% (581.31 / 1443.25 ml)
+GM thickness (GMT):           1.89 ± 0.67 mm
+Segmentations are saved in /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/mri
+Reports are saved in /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/report
+Labels are saved in /Users/shlok/Desktop/sa(d)i/processed/oasis2/cat12/OAS2_0087_MR1/cat12/label
+------------------------------------------------------------------------
+
+08-Dec-2026 11:51:00 - Done    'CAT12: Segmentation'
+08-Dec-2026 11:51:00 - Running 'De-face Images'
+08-Dec-2026 11:51:21 - Done    'De-face Images'
+08-Dec-2026 11:51:21 - Running 'Move/Delete Files'
+08-Dec-2026 11:51:21 - Done    'Move/Delete Files'
+08-Dec-2026 11:51:21 - Done
+
+Bye for now...
+
